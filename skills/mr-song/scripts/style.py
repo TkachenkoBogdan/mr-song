@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prints the head of a song.toml for an MR, drawn from a style file.
 
-Usage: style.py <mr-iid> <save_dir> [--style NAME|PATH] [--reroll N] [--duration SECONDS]
+Usage: style.py <mr-iid> <save_dir> [--style NAME|PATH] [--reroll N] [--duration SECONDS] [--steer "TEXT"]
        style.py --list
 
 A style is a TOML file (format in STYLES.md). Which one, first match wins:
@@ -11,6 +11,9 @@ A style is a TOML file (format in STYLES.md). Which one, first match wins:
   4. post-hardcore-2007 (the house style)
 Names are searched in ~/.config/mr-song/styles/ (your own; overrides a built-in of the same name), then in the
 skill's styles/ folder.
+
+--steer adds the user's own words to the caption, right after the genre (e.g. "in the style of Reinventing Your Exit by
+Underoath, screamed verses trading with a clean sung chorus"); the rest of the draw stays the same.
 
 The draw is seeded by the MR number, so a re-run of the same MR gives the same song; `--reroll N` draws another.
 The output starts with comment lines (style name and label, tag, lyric rules), then the config, and ends with the
@@ -100,7 +103,10 @@ def main() -> None:
 
     # Draw order (caption parts, structure, bpm, key) is fixed so a seed always gives the same song.
     rng = random.Random(f"{iid}:{reroll}")
-    caption = ", ".join(rng.choice(part) if isinstance(part, list) else part for part in s["caption"])
+    parts = [rng.choice(part) if isinstance(part, list) else part for part in s["caption"]]
+    if opts.get("--steer"):
+        parts.insert(1, opts["--steer"].strip())
+    caption = ", ".join(parts)
     structure = rng.choice(s["structures"])
     bpm = s["bpm"]
     if isinstance(bpm, dict):
