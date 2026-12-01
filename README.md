@@ -8,6 +8,54 @@
 
 It only ever appends its own block between `<!-- mr-song -->` markers; a re-run replaces that block and nothing else.
 
+## Requirements
+
+| | Minimum | Why |
+|---|---|---|
+| Mac | Apple Silicon (M1 or later) | ACE-Step runs here on MLX and Metal; Intel Macs, Linux and Windows aren't supported by this plugin |
+| Memory | 16 GB RAM (32 GB is comfortable) | the 1.7B planner model and the music model load together |
+| Disk | ~15 GB free | ACE-Step and its models (~10 GB), plus a few MB per song |
+| macOS tools | `afinfo` (built in) | reads the song's length |
+| Homebrew tools | `uv`, `lame`, `node`, `librsvg`, `imagemagick`, `glab`, Python 3.11+ | Python env for ACE-Step, MP3 encoding, GIF rendering, GitLab access |
+| GitLab | an account with Developer access or more on the MR's project | reading the MR, uploading files, editing the description |
+| Claude Code | any recent version | runs the skill |
+
+Install the tools in one go:
+
+```bash
+brew install uv lame node librsvg imagemagick glab python
+```
+
+### GitLab and `glab`
+
+mr-song works with **GitLab only** (gitlab.com or a self-hosted GitLab), not GitHub pull requests. It uses [`glab`](https://gitlab.com/gitlab-org/cli), GitLab's command-line tool, to read the MR and its diff, and borrows glab's sign-in token to upload the song and GIFs and update the description. Sign in once:
+
+```bash
+glab auth login --hostname gitlab.com --web
+```
+
+For a self-hosted GitLab, use its host name instead of `gitlab.com`. Check it worked:
+
+```bash
+glab config get token --host gitlab.com
+```
+
+It should print a token. Don't paste that token anywhere.
+
+If `glab auth login` crashes on macOS with a missing keychain item, store the token in glab's config file instead of the keychain:
+
+```bash
+glab auth logout
+```
+
+```bash
+glab config set use_keyring false --host gitlab.com
+```
+
+```bash
+glab auth login --hostname gitlab.com --web
+```
+
 ## Install
 
 1. In Claude Code:
@@ -24,7 +72,7 @@ Everything runs locally: no music service, no API cost for the audio. A song tak
 
 ## Your own genre
 
-The house sound is 2007 post-hardcore / emo-core. Add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "megadeth version of !2342".
+The house sound is 2007 post-hardcore / emo-core. Add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "megadeth version of !42".
 
 ## Settings
 
