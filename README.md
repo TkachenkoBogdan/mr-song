@@ -82,6 +82,18 @@ glab auth login --hostname gitlab.com --web
    /plugin install mr-song@mr-song
    ```
 
+   In the Claude desktop app, or anywhere `/plugin` isn't available, run the same in a terminal:
+
+   ```bash
+   claude plugin marketplace add TkachenkoBogdan/mr-song
+   ```
+
+   ```bash
+   claude plugin install mr-song@mr-song
+   ```
+
+   Then start a new session so the skills load.
+
 2. Ask Claude: `set up mr-song`. It runs the skill's `setup.sh --install`, which checks your Mac (Apple Silicon, 16 GB RAM, ~15 GB disk), prints the `brew install` line for anything missing, clones ACE-Step 1.5 into `~/.local/share/mr-song/ace-step`, and checks that `glab` is signed in. The models (~10 GB) download on the first song.
 3. Ask Claude: `make a song for https://gitlab.com/<group>/<project>/-/merge_requests/<iid>`
 
