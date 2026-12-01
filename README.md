@@ -106,6 +106,43 @@ style = "post-hardcore-2007"           # your default style
 ace_step_dir = "~/somewhere/ace-step"  # an existing ACE-Step 1.5 checkout
 ```
 
+## Free up space or uninstall
+
+What mr-song keeps on your Mac:
+
+| Where | Size | What |
+|---|---|---|
+| `~/.local/share/mr-song/ace-step` | ~11 GB | ACE-Step, its Python env and the music models |
+| `~/.cache/mr-song` | ~10–20 MB per song | work folders: the MP3, the WAV, the GIFs, description backups, the song history |
+| `~/.config/mr-song` | a few KB | your styles and settings |
+
+**Free space and keep using it:** the WAVs are most of each song folder, and nothing reads them after the MP3 is made.
+
+```bash
+find ~/.cache/mr-song -name '*.wav' -delete
+```
+
+**Uninstall everything:** ask Claude `uninstall mr-song`, or run the script yourself. It first lists what it would remove and how big it is, and removes nothing until you add `--yes`:
+
+```bash
+~/.claude/plugins/marketplaces/mr-song/skills/mr-song/scripts/uninstall.sh
+```
+
+```bash
+~/.claude/plugins/marketplaces/mr-song/skills/mr-song/scripts/uninstall.sh --yes
+```
+
+Add `--keep-styles` to keep `~/.config/mr-song`. If you pointed `ace_step_dir` at your own ACE-Step checkout, the script leaves it alone. Then remove the plugin in Claude Code:
+
+```text
+/plugin uninstall mr-song@mr-song
+/plugin marketplace remove mr-song
+```
+
+Optional, only if nothing else uses them: `uv cache prune` (uv's shared download cache) and `brew uninstall lame librsvg imagemagick glab`.
+
+Songs already attached to MRs stay there. To take one off, edit the MR description and delete everything from `<!-- mr-song:start -->` to `<!-- mr-song:end -->`.
+
 ## Test
 
 ```bash

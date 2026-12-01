@@ -1,6 +1,6 @@
 ---
 name: mr-song
-description: Turn your MR into a song — reads the MR, writes lyrics about its real changes, generates the song locally with ACE-Step, and appends a Now playing banner, a random funny 2007 look, the player and folded lyrics to the MR description. Use when given an MR link to sing, asked for an MR song in a style (e.g. "sea-shanty version of !42"), or asked to set mr-song up.
+description: Turn your MR into a song — reads the MR, writes lyrics about its real changes, generates the song locally with ACE-Step, and appends a Now playing banner, a random funny 2007 look, the player and folded lyrics to the MR description. Use when given an MR link to sing, asked for an MR song in a style (e.g. "sea-shanty version of !42"), or asked to set mr-song up, free its disk space or uninstall it.
 ---
 
 # MR song
@@ -87,6 +87,10 @@ python3 $S/attach.py <mr-url> <slug>.mp3 song.toml "<title>" "<style label>" --g
 `<style label>` is the text after `·` on the first line of song.toml. Uploads both GIFs and the MP3 (the banner shown, the look folded under *Merch table* after the lyrics), removes this skill's previous block if any, appends the new one at the bottom, refuses to write if the description changed mid-run, verifies by reading back, backs the old description up next to the MP3, and adds the song to `~/.cache/mr-song/history.json`. Give the user the MR link, the look drawn, and the backup path.
 
 Ask before attaching only when the user asked for the song alone ("just make the song") or named no MR.
+
+## Free space or uninstall
+
+On "free up space": `find ~/.cache/mr-song -name '*.wav' -delete`, then say how much was freed. On "uninstall mr-song": run `$S/uninstall.sh` (lists, removes nothing), show the user the list, and only on their yes run `$S/uninstall.sh --yes` (add `--keep-styles` if they want their styles kept). Then tell them to run `/plugin uninstall mr-song@mr-song` and `/plugin marketplace remove mr-song` themselves.
 
 ## Cost
 
