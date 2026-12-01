@@ -54,7 +54,7 @@ Tips for captions that work with ACE-Step:
 | Name | Sounds like | Draws per MR |
 |---|---|---|
 | **post-hardcore-2007** (default) | Saosin, Underoath, Funeral for a Friend | voice, guitars, drums, texture, mood, tempo, key, structure |
-| punk-rock-2001 | early 2000s pop-punk / skate punk, Sum 41 and blink-182 | voices, guitars, drums, mood, tempo, key, structure |
+| punk-rock-2001 | 1999–2001 California pop-punk, modelled on blink-182 | voices, guitars, drums, mood, tempo, key, structure |
 | sea-shanty | a crew choir at sea | instruments, mood, tempo, key |
 
 The house style's reference take is `reference/call-me-ledger/`: read its README for what made it work.

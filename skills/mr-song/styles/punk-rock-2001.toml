@@ -1,33 +1,36 @@
-# Early 2000s pop-punk / skate punk. Every MR gets a different draw from the same world.
+# Late 90s / early 2000s pop-punk, modelled closely on blink-182. Every MR gets a different draw from the same world.
 label = "Early 2000s punk rock"
 tag = "punk rock"
 
 caption = [
-  "early 2000s pop-punk and skate punk, in the vein of Sum 41 and blink-182, polished bright punk rock production",
-  ["nasal snotty male lead trading lines with a second male vocalist",
-   "energetic male lead with shouted gang vocals on the hook",
-   "two male vocalists trading verses and harmonising on the chorus"],
-  ["fast downstroked power chords", "palm-muted verse riffs exploding into open choruses",
-   "crunchy riffs with quick metal-tinged guitar leads"],
-  ["fast punk beat with busy drum fills", "driving skate punk drums with tom rolls",
-   "half-time breakdown into a double-time chorus"],
-  "punchy melodic bass, big sing-along chorus",
-  ["bratty and carefree", "bittersweet nostalgia", "frustrated and restless", "summer skatepark energy"],
+  "blink-182 style pop-punk, Enema of the State and Take Off Your Pants and Jacket era, 1999 to 2001 California pop-punk, bright polished punk rock production",
+  ["nasal whiny high male lead trading lines with a lower deadpan male vocalist",
+   "two male vocalists trading verses, a nasal high lead and a warm baritone, harmonising on the chorus",
+   "nasal snotty male lead with a second voice answering each line"],
+  ["fast palm-muted power chords with ringing octave guitar leads",
+   "simple catchy power-pop guitar riffs in major keys",
+   "chugging downstroked verses opening into big ringing choruses"],
+  ["tight fast punk drums with snare rolls and busy hi-hat work",
+   "driving skate punk beat with quick tom fills",
+   "fast punk beat dropping to half-time on the bridge"],
+  "melodic pick-played bass, short catchy sing-along chorus",
+  ["bratty and carefree", "bittersweet teenage nostalgia", "goofy summer energy", "lovesick and restless"],
 ]
 
-bpm = { from = 168, to = 200, step = 4 }
-keys = ["C major", "D major", "E major", "G major", "A major", "B minor"]
+bpm = { from = 172, to = 200, step = 4 }
+keys = ["C major", "D major", "E major", "F major", "G major", "A major"]
 
 structures = [
-  ["[Intro - guitar riff]", "[Verse 1]", "[Pre-Chorus]", "[Chorus - gang vocals]",
-   "[Verse 2]", "[Pre-Chorus]", "[Chorus - gang vocals]", "[Bridge - half-time]", "[Chorus - gang vocals]", "[Outro]"],
-  ["[Intro - drums]", "[Verse 1]", "[Chorus - gang vocals]", "[Verse 2]", "[Chorus - gang vocals]",
-   "[Guitar Solo]", "[Breakdown - shouted]", "[Chorus - gang vocals]", "[Outro - gang vocals]"],
+  ["[Intro - guitar riff]", "[Verse 1 - first voice]", "[Pre-Chorus]", "[Chorus - both voices]",
+   "[Verse 2 - second voice]", "[Pre-Chorus]", "[Chorus - both voices]", "[Bridge - half-time]",
+   "[Chorus - both voices]", "[Outro - na na na]"],
+  ["[Intro - drums]", "[Verse 1 - first voice]", "[Chorus - both voices]", "[Verse 2 - second voice]",
+   "[Chorus - both voices]", "[Bridge - quiet then loud]", "[Chorus - both voices]", "[Outro]"],
 ]
 
 lyrics = """
-First person, cheeky and self-aware: the MR as a story about growing up, moving out or quitting a dead-end job.
-Short punchy lines with everyday imagery (skateparks, curfews, parents' garage). Sing real names plainly.
-A shouted part built on one repeated technical line.
+First person, cheeky and self-aware, a little lovesick: the MR as growing up, moving out, or missing someone.
+Short punchy lines with everyday suburban imagery (skateparks, curfews, the parents' garage). Sing real names plainly.
+The two voices trade verses; both sing the chorus. A "na na na" outro is fine.
 A four-line chorus, word for word each time, the title in its first line.
 """
