@@ -18,7 +18,7 @@ caption = [
   ["bittersweet heartbreak", "desperate and urgent", "hopeful anthemic release", "dark stormy tension"],
 ]
 
-# Real bands of the genre. Each song's band name is a mash-up of two of them (e.g. "Funeral for a Saosin").
+# Real bands of the genre. Two are drawn per song as inspiration for an invented band name.
 bands = [
   "Saosin", "Underoath", "Funeral for a Friend", "Thursday", "Taking Back Sunday", "The Used", "Silverstein",
   "Chiodos", "Senses Fail", "Story of the Year", "Hawthorne Heights", "Alesana", "From First to Last", "Finch",

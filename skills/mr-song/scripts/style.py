@@ -63,18 +63,6 @@ def load(path: Path) -> dict:
     return s
 
 
-def mash(a: str, b: str) -> str:
-    """A first try at a band name from two real ones: the front of one, the end of the other."""
-    wa, wb = a.split(), b.split()
-    if wa[0].lower() == "the" and len(wa) > 1:
-        wa = wa[1:]
-    if len(wa) > 1:
-        return " ".join(wa[:-1] + [wb[-1]])
-    if len(wb) > 1:
-        return " ".join([wa[0]] + wb[1:])
-    return f"{wa[0]} {wb[0]}"
-
-
 def list_styles() -> None:
     seen = set()
     for d in DIRS:
@@ -120,8 +108,7 @@ def main() -> None:
     if s.get("bands") and len(s["bands"]) >= 2:
         # Own seed, so adding bands never changes an MR's sound draw.
         a_, b_ = random.Random(f"{iid}:{reroll}:band").sample(s["bands"], 2)
-        band_lines = [f"# band mix: {a_} × {b_}",
-                      f"# band: {mash(a_, b_)}"]
+        band_lines = [f"# band inspiration: {a_} × {b_}"]
 
     print(f"# mr-song style: {path.stem} · {s['label']}")
     print(f"# tag: {s.get('tag', path.stem)}")

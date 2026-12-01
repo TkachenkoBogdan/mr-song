@@ -57,7 +57,11 @@ It prints the style's name and label, its lyric rules (`# lyrics:` comments), th
 
 **Steer it.** When the user points at a song (a name, or a Spotify or YouTube link: find its title and artist) or describes a sound ("more screaming", "slower, with piano"), pass it as `--steer`: a few caption words after the genre, e.g. `--steer "in the style of Reinventing Your Exit by Underoath, screamed verses trading with a high clean sung voice"`. Match the section tags to it too (e.g. `[Verse 1 - screamed]` then `[Verse 1 - clean sung]` for trading vocals). The style's draw stays the same.
 
-**Name the song and the band.** The song title comes from the chorus hook. The band is a mash-up of the two real bands on the `# band mix:` line (e.g. Funeral for a Friend × Saosin → *Funeral for a Saosin*); `style.py` writes a first try on the `# band:` line. Rewrite that line if a better mash-up reads more like a real 2007 band name, keeping words from both. The banner and the MR show it as *Title* by **Band**.
+**Name the song and the band.** The song title comes from the chorus hook. For the band, invent an original name and add it as a `# band: <name>` line under `# band inspiration:` in song.toml. Rules:
+- Write it the way bands of the genre named themselves (2007 post-hardcore: long poetic phrases, "A ___ to ___", "From ___ to ___", "___ the ___", a line torn from a diary), using the two inspiration bands for tone and shape, not as words to splice.
+- Make it about this MR's story in disguise: "A Loop Called Yesterday" for a sound that never stopped, "Strength Sets for the Heartbroken" for a gym opened to everyone.
+- Never glue words of the two real names together ("Jimmy Eat Yellowcard"), never reuse a real band's name, and no abbreviations.
+The banner and the MR show it as *Title* by **Band**; with no `# band:` line they show the title alone.
 
 ## 3. Write the jokes
 
