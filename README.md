@@ -4,7 +4,7 @@
 
 - a **Now playing** equalizer banner (GIF)
 - the **theme song** player and the **lyrics**, folded
-- a random funny GIF folded under **Merch table**: festival lineup, mixtape, tour tee, album cover, running order, setlist, backstage pass, away message, burned CD, flyer, venue marquee, tour van map, guest list, top tracks chart or price board
+- a random funny GIF, folded under its own name (e.g. **Backstage pass**): festival lineup, mixtape, tour tee, album cover, running order, setlist, backstage pass, away message, burned CD, flyer, venue marquee, tour van map, guest list, top tracks chart or price board
 
 It only ever appends its own block between `<!-- mr-song -->` markers; a re-run replaces that block and nothing else.
 

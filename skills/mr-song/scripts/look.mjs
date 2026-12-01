@@ -1,4 +1,4 @@
-// Renders the MR's funny look GIF for the folded Merch table, drawn at random (seeded by the MR number) from 15 looks:
+// Renders the MR's funny look GIF folded in the MR under the look's name, drawn at random (seeded by the MR number) from 15 looks:
 // lineup, mixtape, tee, cover, program, setlist, laminate, away, cdr, flyer, marquee, vanmap, guestlist, scrobbles,
 // pricelist. The jokes come from look.json, written per MR; tracklists, tour dates and charts come from the song
 // history (~/.cache/mr-song/history.json).
@@ -32,6 +32,11 @@ const songs = [...history.filter(h => h.ref !== S.ref), { ref: S.ref, title: S.t
 const LOOKS = ['lineup', 'mixtape', 'tee', 'cover', 'program', 'setlist', 'laminate', 'away', 'cdr', 'flyer',
   'marquee', 'vanmap', 'guestlist', 'scrobbles', 'pricelist'];
 function seeded(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 2 ** 32; }
+// What each look is, for the fold's title in the MR ("<details><summary>Backstage pass</summary>").
+const TITLES = { lineup: 'Festival poster', mixtape: 'Mixtape', tee: 'Tour tee', cover: 'Album cover',
+  program: 'Running order', setlist: 'Setlist', laminate: 'Backstage pass', away: 'Away message', cdr: 'Burned CD',
+  flyer: 'Gig flyer', marquee: 'Venue marquee', vanmap: 'Tour van route', guestlist: 'Guest list',
+  scrobbles: 'Top tracks', pricelist: 'Merch price board' };
 const look = opt('--look') ?? LOOKS[Math.floor(seeded(`${S.iid}:${opt('--reroll') ?? 0}`) * LOOKS.length)];
 if (!LOOKS.includes(look)) { console.error(`unknown look ${look}`); process.exit(1); }
 
@@ -335,4 +340,6 @@ const fps = look === 'cover' ? 25 : FPS;
 await run('magick', ['-delay', String(Math.round(100 / fps)), ...pngs, '-loop', '0', '-dither', 'None', '-colors', '64',
   '-layers', 'OptimizeTransparency', out], { maxBuffer: 1 << 26 });
 fs.rmSync(dir, { recursive: true, force: true });
-console.log(`look: ${look}  ${path.basename(out)}  ${L.frames} frames  ${Math.round(fs.statSync(out).size / 1024)} KB`);
+// attach.py reads the title from <out>.title.
+fs.writeFileSync(`${out}.title`, TITLES[look]);
+console.log(`look: ${look} (${TITLES[look]})  ${path.basename(out)}  ${L.frames} frames  ${Math.round(fs.statSync(out).size / 1024)} KB`);

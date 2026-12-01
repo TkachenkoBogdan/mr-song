@@ -45,7 +45,7 @@ done; pass "all looks render ($(ls look-*.gif | wc -l | tr -d ' '))"
 # 6 · attach
 if [ -z "$MR" ]; then
   python3 "$S/attach.py" https://gitlab.com/group/project/-/merge_requests/1 test.mp3 song.toml "Green Before Merge" "e2e" \
-    --gif banner.gif --folded-gif look-setlist.gif --dry-run > dry.md && grep -q '^\*Chorus\*' dry.md && grep -q 'mr-song:end' dry.md || fail "attach --dry-run lyrics"
+    --gif banner.gif --folded-gif look-setlist.gif --dry-run > dry.md && grep -q "<summary>Setlist</summary>" dry.md && grep -q '^\*Chorus\*' dry.md && grep -q 'mr-song:end' dry.md || fail "attach --dry-run lyrics"
   pass "attach (dry run; pass a test MR URL to write for real)"
 else
   python3 "$S/attach.py" "$MR" test.mp3 song.toml "Green Before Merge" "e2e" --gif banner.gif --folded-gif look-setlist.gif > attach.log \
@@ -58,7 +58,7 @@ else
 import json,sys; d=json.load(sys.stdin)['description']
 assert d.count('<!-- mr-song:start -->')==1, 'block count'
 assert d.rstrip().endswith('<!-- mr-song:end -->'), 'block not at bottom'
-assert 'Merch table' in d and d.count('.gif')==2, 'gifs'" || fail "description check"
+assert '<summary>Setlist</summary>' in d and d.count('.gif')==2, 'gifs'" || fail "description check"
   pass "one block, at the bottom, banner + folded look"
 fi
 rm -rf "$W"; echo "e2e passed"

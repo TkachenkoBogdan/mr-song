@@ -80,10 +80,18 @@ def main() -> None:
     folded = [extra[i + 1] for i, a in enumerate(extra) if a == "--folded-gif"]
     host, project, iid = parse_url(url)
 
+    def gif_width(g: str) -> int:
+        # The GIFs are drawn at 2x for sharpness; show them at their drawn size, or GitLab stretches them to the page.
+        return int.from_bytes(pathlib.Path(g).read_bytes()[6:8], "little") // 2
+
+    def fold_title(g: str) -> str:
+        t = pathlib.Path(f"{g}.title")
+        return t.read_text().strip() if t.exists() else "Merch table"
+
     def make_block(up) -> str:
-        gif_md = "".join(f"![{title} ({pathlib.Path(g).stem})]({up(g)})\n\n" for g in gifs)
+        gif_md = "".join(f"![{title} ({pathlib.Path(g).stem})]({up(g)}){{width={gif_width(g)}}}\n\n" for g in gifs)
         # The funny look sits in its own fold after the lyrics, so the visible block stays one banner and a player.
-        merch_md = "".join(f"\n\n<details>\n<summary>Merch table</summary>\n\n![{title} ({pathlib.Path(g).stem})]({up(g)})\n\n</details>"
+        merch_md = "".join(f"\n\n<details>\n<summary>{fold_title(g)}</summary>\n\n![{title} ({fold_title(g)})]({up(g)}){{width={gif_width(g)}}}\n\n</details>"
                            for g in folded)
         return (f"{START}\n{gif_md}**Theme song** — *{title}* ({style}, generated locally with ACE-Step)\n\n"
                 f"![{title}]({up(mp3)})\n\n<details>\n<summary>Lyrics</summary>\n\n"

@@ -14,13 +14,13 @@ Every MR gets the same block, in this order (1, 3, 4, 5), between `<!-- mr-song 
 | # | Part | Made by | Same every MR | Varies per MR |
 |---|---|---|---|---|
 | 1 | **Now playing** banner GIF | `banner.mjs` | equalizer bars, layout, colours | title, MR, bpm, key, length |
-| 5 | **Funny look** GIF, folded under *Merch table* | `look.mjs` | the 15 looks below | which look (seeded by MR number), jokes from `look.json`, tracklist and tour dates from the song history |
+| 5 | **Funny look** GIF, folded under the look's name (e.g. *Backstage pass*) | `look.mjs` | the 15 looks below | which look (seeded by MR number), jokes from `look.json`, tracklist and tour dates from the song history |
 | 3 | **Theme song** line + audio player | `attach.py` | wording | title |
 | 4 | **Lyrics**, folded | `attach.py` | format | the words |
 
 - **Sound:** the style file in use, by default `post-hardcore-2007` (Saosin, Underoath, Funeral for a Friend), drawn per MR by `style.py`. Users add their own genres as TOML files in `~/.config/mr-song/styles/` and pick a default in `~/.config/mr-song/config.toml` ([STYLES.md](STYLES.md)). Another style only when the user names one for this song: `--style NAME`.
 - **Always on top:** the Now playing equalizer banner, never folded, never drawn.
-- **Looks in the draw (folded under *Merch table*), 15:** `lineup` festival poster, `mixtape`, `tee` tour tee, `cover` album cover, `program` running order, `setlist` taped setlist, `laminate` backstage pass, `away` buddy-list away message, `cdr` burned CD, `flyer` telephone-pole flyer, `marquee` venue sign, `vanmap` tour van route, `guestlist` door clipboard, `scrobbles` weekly top tracks, `pricelist` merch price board. `--look <name>` forces one, `--reroll N` draws again.
+- **Looks in the draw (each folded under its own name), 15:** `lineup` festival poster, `mixtape`, `tee` tour tee, `cover` album cover, `program` running order, `setlist` taped setlist, `laminate` backstage pass, `away` buddy-list away message, `cdr` burned CD, `flyer` telephone-pole flyer, `marquee` venue sign, `vanmap` tour van route, `guestlist` door clipboard, `scrobbles` weekly top tracks, `pricelist` merch price board. `--look <name>` forces one, `--reroll N` draws again.
 - **Reference take:** `reference/call-me-ledger/` in this skill's folder — read its README before writing lyrics.
 - **Length:** 120 s; `--duration S` on `style.py` (10–600).
 
@@ -84,7 +84,7 @@ Done when all three print (the MP3's duration, both GIF sizes). Read one coalesc
 python3 $S/attach.py <mr-url> <slug>.mp3 song.toml "<title>" "<style label>" --gif now-playing.gif --folded-gif look.gif
 ```
 
-`<style label>` is the text after `·` on the first line of song.toml. Uploads both GIFs and the MP3 (the banner shown, the look folded under *Merch table* after the lyrics), removes this skill's previous block if any, appends the new one at the bottom, refuses to write if the description changed mid-run, verifies by reading back, backs the old description up next to the MP3, and adds the song to `~/.cache/mr-song/history.json`. Give the user the MR link, the look drawn, and the backup path.
+`<style label>` is the text after `·` on the first line of song.toml. Uploads both GIFs and the MP3 (the banner shown, the look folded under its name after the lyrics; `look.mjs` writes that name to `look.gif.title`; every GIF is shown at its drawn size, not stretched), removes this skill's previous block if any, appends the new one at the bottom, refuses to write if the description changed mid-run, verifies by reading back, backs the old description up next to the MP3, and adds the song to `~/.cache/mr-song/history.json`. Give the user the MR link, the look drawn, and the backup path.
 
 Ask before attaching only when the user asked for the song alone ("just make the song") or named no MR.
 
