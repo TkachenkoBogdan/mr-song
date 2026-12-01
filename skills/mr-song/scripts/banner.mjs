@@ -16,6 +16,7 @@ const bpm = Number(cfg.match(/^bpm = (\d+)/m)?.[1] ?? 160);
 const key = cfg.match(/^keyscale = "(.+)"/m)?.[1] ?? '';
 const secs = Number(cfg.match(/^duration = (\d+)/m)?.[1] ?? 120);
 const tag = cfg.match(/^# tag: (.+)$/m)?.[1] ?? 'post-hardcore';
+const band = cfg.match(/^# band: (.+)$/m)?.[1]?.trim() ?? '';
 
 const W = 800, H = 180, FPS = 25, BEATS = 8;
 const loop = (60 / bpm) * BEATS, N = Math.round(loop * FPS);
@@ -66,7 +67,7 @@ function frame(f) {
   <g filter="url(#g)" opacity="0.7">${glow}</g>${bars}
   <circle cx="38" cy="43" r="${(4 + 1.5 * kick).toFixed(2)}" fill="${C.red}"/>
   <text x="48" y="47" font-family="${MONO}" font-size="12" font-weight="700" fill="${C.red}">NOW PLAYING</text>
-  <text x="150" y="47" font-family="${MONO}" font-size="12" fill="${C.dim}">${esc(ref)}</text>
+  <text x="150" y="47" font-family="${MONO}" font-size="12" fill="${C.dim}">${esc(ref)}${band ? ` · by ${esc(band.length > 26 ? band.slice(0, 25) + "…" : band)}` : ""}</text>
   ${titleSvg}
   <text x="33" y="${128 + dy}" font-family="${MONO}" font-size="12" fill="${C.dim}">${esc(tag)} · ${bpm} BPM · ${esc(key)} · ${len}</text>
   <text x="33" y="${149 + dy - (dy ? 4 : 0)}" font-family="${MONO}" font-size="12" fill="${C.faint}">▶ press play below for sound</text>

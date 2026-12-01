@@ -31,6 +31,9 @@ caption = [
 bpm = { from = 96, to = 120 }    # or a number (bpm = 104), or a list ([96, 108, 120]); step defaults to 4
 keys = ["D major", "G major"]    # or one: keys = "D major"
 
+# Optional: real bands of the genre. Each song's band name is a mash-up of two of them.
+bands = ["The Longest Johns", "The Wellermen", "Fisherman's Friends"]
+
 # One structure is drawn per MR. Section tags steer the arrangement; the text after " - " is a hint to the model.
 structures = [
   ["[Verse 1 - lead]", "[Chorus - crew]", "[Verse 2 - lead]", "[Chorus - crew]", "[Outro - crew]"],

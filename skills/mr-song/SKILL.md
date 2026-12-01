@@ -55,6 +55,8 @@ python3 $S/style.py <iid> <work dir>/wav [--style NAME] > song.toml
 
 It prints the style's name and label, its lyric rules (`# lyrics:` comments), then caption, bpm, key and the section tags. Write lyric lines under each tag (intro and solo tags stay empty), then close the string with three double quotes. Follow the style's `# lyrics:` rules; always sing real names plainly (services, files, dates, numbers as words) and keep the chorus word for word each time, title in its first line. Done when every red/yellow change is in a line.
 
+**Name the song and the band.** The song title comes from the chorus hook. The band is a mash-up of the two real bands on the `# band mix:` line (e.g. Funeral for a Friend × Saosin → *Funeral for a Saosin*); `style.py` writes a first try on the `# band:` line. Rewrite that line if a better mash-up reads more like a real 2007 band name, keeping words from both. The banner and the MR show it as *Title* by **Band**.
+
 ## 3. Write the jokes
 
 Write `look.json` — every field from this MR's own words:

@@ -23,7 +23,7 @@ From the request, settle in plain words:
 | Key | major for bright, minor for dark; 3–7 keys |
 | Shape | verse/chorus, call and response, hook-heavy… |
 
-Fill anything the user leaves open with what the genre usually has; ask at most one question, and only when the genre itself is unclear. Don't name a real artist, song or album in the file unless the user names one themself for their own use.
+Fill anything the user leaves open with what the genre usually has; ask at most one question, and only when the genre itself is unclear. Name real artists only in `bands` (6–20 of the genre's well-known bands: mr-song mashes two of them into each song's band name) and, if the user asks, in the caption.
 
 ## 2. Write the file
 
@@ -41,6 +41,7 @@ caption = [
   "melodic bass, big sing-along chorus",                                   # always
   ["bittersweet nostalgia", "carefree summer energy", "frustrated and restless"],
 ]
+bands = ["blink-182", "Sum 41", "Green Day", "The Offspring", "New Found Glory", "Simple Plan"]   # 6–20 real bands; each song's band is a mash-up of two
 bpm = { from = 160, to = 196, step = 4 }
 keys = ["D major", "E major", "A major", "B minor"]
 

@@ -88,12 +88,15 @@ def main() -> None:
         t = pathlib.Path(f"{g}.title")
         return t.read_text().strip() if t.exists() else "Merch table"
 
+    m = re.search(r"^# band: (.+)$", pathlib.Path(config).read_text(), re.M)
+    by = f" by **{m.group(1).strip()}**" if m else ""
+
     def make_block(up) -> str:
         gif_md = "".join(f"![{title} ({pathlib.Path(g).stem})]({up(g)}){{width={gif_width(g)}}}\n\n" for g in gifs)
         # The funny look sits in its own fold after the lyrics, so the visible block stays one banner and a player.
         merch_md = "".join(f"\n\n<details>\n<summary>{fold_title(g)}</summary>\n\n![{title} ({fold_title(g)})]({up(g)}){{width={gif_width(g)}}}\n\n</details>"
                            for g in folded)
-        return (f"{START}\n{gif_md}**Theme song** — *{title}* ({style}, generated locally with ACE-Step)\n\n"
+        return (f"{START}\n{gif_md}**Theme song** — *{title}*{by} ({style}, generated locally with ACE-Step)\n\n"
                 f"![{title}]({up(mp3)})\n\n<details>\n<summary>Lyrics</summary>\n\n"
                 f"{lyrics_markdown(config)}\n\n</details>{merch_md}\n{END}")
 
