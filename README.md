@@ -132,12 +132,14 @@ find ~/.cache/mr-song -name '*.wav' -delete
 ~/.claude/plugins/marketplaces/mr-song/skills/mr-song/scripts/uninstall.sh --yes
 ```
 
-Add `--keep-styles` to keep `~/.config/mr-song`. If you pointed `ace_step_dir` at your own ACE-Step checkout, the script leaves it alone. Then remove the plugin in Claude Code:
+It also removes the small model-code folder ACE-Step leaves in `~/.cache/huggingface/modules`. Add `--keep-styles` to keep `~/.config/mr-song`. If you pointed `ace_step_dir` at your own ACE-Step checkout, the script leaves it alone. Then remove the plugin in Claude Code:
 
 ```text
 /plugin uninstall mr-song@mr-song
 /plugin marketplace remove mr-song
 ```
+
+Claude Code keeps the removed plugin's files (~5 MB) marked as orphaned and deletes them on its own later.
 
 Optional, only if nothing else uses them: `uv cache prune` (uv's shared download cache) and `brew uninstall lame librsvg imagemagick glab`.
 

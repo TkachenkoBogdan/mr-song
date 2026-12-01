@@ -29,6 +29,9 @@ else
   echo "         your own ACE-Step checkout (ace_step_dir); delete it yourself if nothing else uses it"
 fi
 item "$HOME/.cache/huggingface/hub/models--ACE-Step--Ace-Step1.5" "the model download's bookkeeping"
+for m in "$HOME"/.cache/huggingface/modules/transformers_modules/acestep*; do
+  item "$m" "model code the music model copies here on first load"
+done
 item "$HOME/.cache/mr-song" "work folders: songs, WAVs, GIFs, description backups, song history"
 if [ $KEEP = 0 ]; then
   item "$HOME/.config/mr-song" "your styles and settings"
