@@ -15,7 +15,7 @@ Use a style other than your default only when the user names it for this song. `
 
 ## Add your own
 
-Put a file in `~/.config/mr-song/styles/<name>.toml`. A file with the same name as a built-in replaces it for you. To make it your default, write `style = "<name>"` in `~/.config/mr-song/config.toml`.
+Only the house style ships with the plugin; every other genre is a file you add. The example below is a made-up sea-shanty style. Put a file in `~/.config/mr-song/styles/<name>.toml`. A file with the same name as a built-in replaces it for you. To make it your default, write `style = "<name>"` in `~/.config/mr-song/config.toml`.
 
 ```toml
 label = "Sea shanty"             # shown in the MR: "Theme song — Title (Sea shanty, …)"
@@ -54,8 +54,6 @@ Tips for captions that work with ACE-Step:
 | Name | Sounds like | Draws per MR |
 |---|---|---|
 | **post-hardcore-2007** (default) | Saosin, Underoath, Funeral for a Friend | voice, guitars, drums, texture, mood, tempo, key, structure |
-| punk-rock-2001 | 1999–2001 California pop-punk, modelled on blink-182 | voices, guitars, drums, mood, tempo, key, structure |
-| sea-shanty | a crew choir at sea | instruments, mood, tempo, key |
 
 The house style's reference take is `reference/call-me-ledger/`: read its README for what made it work.
 

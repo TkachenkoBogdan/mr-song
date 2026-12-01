@@ -1,6 +1,6 @@
 ---
 name: mr-song
-description: Turn your MR into a song — reads the MR, writes lyrics about its real changes, generates the song locally with ACE-Step, and appends a Now playing banner, a random funny 2007 look, the player and folded lyrics to the MR description. Use when given an MR link to sing, asked for an MR song in a style (e.g. "sea-shanty version of !42"), or asked to set mr-song up, free its disk space or uninstall it.
+description: Turn your MR into a song — reads the MR, writes lyrics about its real changes, generates the song locally with ACE-Step, and appends a Now playing banner, a random funny 2007 look, the player and folded lyrics to the MR description. Use when given an MR link to sing, asked for an MR song in a style (e.g. "!42 in my grunge style"), or asked to set mr-song up, free its disk space or uninstall it.
 ---
 
 # MR song

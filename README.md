@@ -107,7 +107,7 @@ The house sound is 2007 post-hardcore / emo-core. The easiest way to get another
 make an mr-song style for early 2000s pop-punk and make it my default
 ```
 
-The plugin's `mr-song-style` skill writes the style file, checks it, offers a 30-second preview and sets it as your default. To do it by hand: add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "sea-shanty version of !42".
+The plugin's `mr-song-style` skill writes the style file, checks it, offers a 30-second preview and sets it as your default. To do it by hand: add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "!42 in my grunge style".
 
 ## Settings
 
