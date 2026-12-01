@@ -1,0 +1,8 @@
+# Sounds like Metallica, Master of Puppets. Named style: used when asked for by name, or set as your default.
+label = "Metallica, Master of Puppets"
+tag = "thrash metal"
+caption = ["Metallica style thrash metal, Master of Puppets era, 1980s Bay Area thrash, deep powerful baritone male vocals, menacing barked delivery with growl, sustained yeah screams, fast palm-muted downpicked E minor riffs, chugging galloping rhythm guitars, wah-drenched shred guitar solo, thundering double kick drums, tight heavy bass, dark epic arena sound"]
+bpm = 190
+keys = ["E minor"]
+structures = [["[Intro - heavy riff]", "[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Verse 2]", "[Pre-Chorus]", "[Chorus]", "[Guitar Solo]", "[Chorus]", "[Outro]"]]
+lyrics = "Short barked lines; the MR as a dark epic struggle."

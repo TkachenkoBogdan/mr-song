@@ -1,0 +1,8 @@
+# Sounds like Bloodhound Gang. Named style: used when asked for by name, or set as your default.
+label = "Bloodhound Gang"
+tag = "comedy rap rock"
+caption = ["Bloodhound Gang style, late 90s comedy rap rock, alternative rock, nasal snotty goofy male rap vocals, deadpan sarcastic delivery, crunchy distorted guitars, bouncy electronic dance beat, synth stabs, party crowd chant chorus, catchy dumb fun hook"]
+bpm = 116
+keys = ["A minor"]
+structures = [["[Intro - spoken]", "[Verse 1]", "[Chorus]", "[Verse 2]", "[Chorus]", "[Outro]"]]
+lyrics = "Deadpan and goofy; the tone can be funny, the facts must be the MR's."

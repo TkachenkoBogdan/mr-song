@@ -1,0 +1,45 @@
+# The house style. Every MR gets a different draw from the same world.
+label = "2007 post-hardcore / emo-core"
+tag = "post-hardcore"
+
+# The caption is joined from these parts in order: a string is used as is, a list draws one item per MR.
+caption = [
+  "2007 post-hardcore, emo-core, screamo, in the vein of Saosin, Underoath and Funeral for a Friend, polished bright 2007 rock production",
+  ["soaring high-pitched clean male tenor lead with raw screamed backing vocals",
+   "screamed verses exploding into a soaring clean sung chorus",
+   "two male vocalists trading raw screams and high melodic clean lines",
+   "passionate clean male tenor lead with shouted gang vocals on the hook"],
+  ["intricate tapped melodic guitar leads", "twin harmonised lead guitars",
+   "shimmering delay-soaked guitar arpeggios", "crunchy palm-muted riffs with ringing octave chords"],
+  ["fast driving drums with double kick", "tight punk-paced snare with rolling tom fills",
+   "technical skittering drum fills", "pounding drums with half-time breakdowns"],
+  ["atmospheric synth pads", "melancholic piano intro", "ambient guitar swells", "glitchy electronic keyboard intro"],
+  "melodic bass, anthemic sing-along chorus",
+  ["bittersweet heartbreak", "desperate and urgent", "hopeful anthemic release", "dark stormy tension"],
+]
+
+bpm = { from = 140, to = 176, step = 4 }
+keys = ["B minor", "C# minor", "D minor", "E minor", "F# minor", "G minor", "A minor"]
+
+# One structure is drawn per MR. Section tags steer the arrangement.
+structures = [
+  ["[Intro - twin guitar harmony]", "[Verse 1 - clean vocals]", "[Pre-Chorus - screamed]",
+   "[Chorus - clean soaring vocals]", "[Verse 2 - clean vocals]", "[Breakdown - screamed]",
+   "[Chorus - clean soaring vocals]", "[Outro - clean vocals]"],
+  ["[Intro - synth and guitar]", "[Verse 1 - screamed]", "[Verse 1 - clean sung]",
+   "[Chorus - clean soaring vocals]", "[Verse 2 - screamed]", "[Verse 2 - clean sung]",
+   "[Breakdown - screamed]", "[Chorus - clean soaring vocals]", "[Outro - clean sung]"],
+  ["[Intro - piano]", "[Verse 1 - clean vocals]", "[Chorus - clean soaring vocals]",
+   "[Verse 2 - clean vocals]", "[Pre-Chorus - screamed]", "[Chorus - clean soaring vocals]",
+   "[Bridge - screamed and clean]", "[Chorus - clean soaring vocals]", "[Outro - gang vocals]"],
+  ["[Intro - tapped guitar lead]", "[Verse 1 - clean vocals]", "[Pre-Chorus - screamed backing]",
+   "[Chorus - clean soaring vocals]", "[Verse 2 - clean vocals]", "[Guitar Solo]",
+   "[Breakdown - screamed]", "[Chorus - clean soaring vocals]", "[Outro]"],
+]
+
+lyrics = """
+Sincere first person, imagery over jokes: the MR told as an identity or heartbreak story, not a changelog.
+Sing real names plainly (services, files, dates, numbers as words). No puns, no ad-libs, no "baby".
+A screamed part built on one repeated technical line.
+A four-line chorus, word for word each time, the title in its first line.
+"""

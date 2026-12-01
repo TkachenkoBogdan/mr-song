@@ -1,0 +1,8 @@
+# Sounds like Rick Ross, Stay Schemin'. Named style: used when asked for by name, or set as your default.
+label = "Rick Ross, Stay Schemin'"
+tag = "rap"
+caption = ["Rick Ross style, Maybach Music luxury rap, deep booming raspy baritone male rapper, slow confident boss delivery, signature grunts, dark cinematic soul sample, lush strings and horns, heavy 808 bass, slow hard trap drums, rich expensive mafioso mood"]
+bpm = 72
+keys = ["F minor"]
+structures = [["[Intro]", "[Verse 1]", "[Hook]", "[Verse 2]", "[Hook]", "[Outro]"]]
+lyrics = "Long confident bars with ad-libs; open the intro with a spoken \"Huh.\""

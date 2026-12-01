@@ -1,0 +1,9 @@
+label = "Sea shanty"
+tag = "shanty"
+caption = ["traditional sea shanty, rousing male crew choir, call and response",
+  ["stomping boots and hand claps", "accordion and fiddle", "bodhran drum and tin whistle"],
+  ["rough salty sailors", "merry drunken crew", "stormy night at sea"]]
+bpm = { from = 96, to = 120 }
+keys = ["D major", "G major", "A minor"]
+structures = [["[Verse 1 - lead]", "[Chorus - crew]", "[Verse 2 - lead]", "[Chorus - crew]", "[Outro - crew]"]]
+lyrics = "The MR as a voyage. The lead sings a line, the crew answers. Chorus word for word."

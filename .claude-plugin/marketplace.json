@@ -1,0 +1,11 @@
+{
+  "name": "mr-song",
+  "owner": { "name": "Bogdan Tkachenko" },
+  "plugins": [
+    {
+      "name": "mr-song",
+      "source": "./",
+      "description": "Turn your MR into a song: lyrics about its real changes, generated locally with ACE-Step, appended to the GitLab MR with a Now playing banner and a funny merch-table GIF."
+    }
+  ]
+}

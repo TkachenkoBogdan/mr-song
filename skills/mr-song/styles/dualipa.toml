@@ -1,0 +1,8 @@
+# Sounds like Dua Lipa, Future Nostalgia. Named style: used when asked for by name, or set as your default.
+label = "Dua Lipa, Future Nostalgia"
+tag = "dance pop"
+caption = ["Dua Lipa style, Future Nostalgia era, 80s revival dance pop, smoky confident female alto vocals, breathy verses and powerful belted chorus, driving pulsing synth bass arpeggio, retro analog synth stabs, four on the floor drums with gated snare, aerobics workout energy, glossy modern production"]
+bpm = 147
+keys = ["A minor"]
+structures = [["[Intro - synth arpeggio]", "[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Verse 2]", "[Pre-Chorus]", "[Chorus]", "[Outro]"]]
+lyrics = "A sing-along pop hook; confident and physical."

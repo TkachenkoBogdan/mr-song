@@ -1,0 +1,8 @@
+# Sounds like Underoath, They're Only Chasing Safety. Named style: used when asked for by name, or set as your default.
+label = "Underoath, They're Only Chasing Safety"
+tag = "post-hardcore"
+caption = ["Underoath style, They're Only Chasing Safety era, 2004 post-hardcore, raw throat-shredding screamed male lead vocals trading lines with a high melodic clean sung male vocal, atmospheric synth keyboards, crunchy palm-muted guitars, melodic twin leads, fast punchy drums with heavy breakdowns, emotional dramatic build, bright punchy production"]
+bpm = 168
+keys = ["C# minor"]
+structures = [["[Intro - synth and guitar]", "[Verse 1 - screamed]", "[Verse 1 - clean sung]", "[Chorus - clean soaring vocals]", "[Verse 2 - screamed]", "[Verse 2 - clean sung]", "[Breakdown - screamed]", "[Chorus - clean soaring vocals]", "[Outro]"]]
+lyrics = "Screamed lines answered by clean sung ones; chorus word for word."

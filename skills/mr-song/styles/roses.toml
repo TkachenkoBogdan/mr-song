@@ -1,0 +1,8 @@
+# Sounds like Funeral for a Friend, Hours. Named style: used when asked for by name, or set as your default.
+label = "Funeral for a Friend, Hours"
+tag = "post-hardcore"
+caption = ["Funeral for a Friend style, mid 2000s Welsh post-hardcore emo, passionate melodic clean male tenor vocals with occasional screamed backing vocals, twin harmonised lead guitars, driving punchy drums, melodic bass, anthemic sing-along chorus, bittersweet melancholic mood"]
+bpm = 150
+keys = ["B minor"]
+structures = [["[Intro - twin guitar harmony]", "[Verse 1]", "[Pre-Chorus - screamed backing]", "[Chorus]", "[Verse 2]", "[Pre-Chorus - screamed backing]", "[Chorus]", "[Bridge - screamed and clean]", "[Chorus]", "[Outro]"]]
+lyrics = "Sincere, dramatic, first person; the MR's facts as heartbreak and letting go. Chorus word for word."

@@ -1,0 +1,6 @@
+{ "iid": 1, "ref": "!1", "title": "Green Before Merge", "bpm": 160, "key": "E minor", "length": "0:30",
+  "bands": ["THE PIPELINE PASSED", "Flaky Test Romance", "Lint Before Love", "Rebase Me Gently", "The Draft MR"],
+  "poster_footer": "e2e test night · no real MR harmed",
+  "tape_note": "this is only a test.",
+  "tee_logo": "E2E", "tee_back": "it worked on my machine",
+  "sessions": "the fixture sessions" }

@@ -1,0 +1,52 @@
+caption = "2007 post-hardcore, emo-core, screamo, in the vein of Saosin, Underoath and Funeral for a Friend, polished bright 2007 rock production, screamed verses exploding into a soaring clean sung chorus, twin harmonised lead guitars, technical skittering drum fills, ambient guitar swells, melodic bass, anthemic sing-along chorus, dark stormy tension"
+bpm = 176
+keyscale = "G minor"
+timesignature = "4"
+duration = 120
+vocal_language = "en"
+instrumental = false
+thinking = true
+batch_size = 1
+audio_format = "wav"
+save_dir = "<work dir>/wav"
+lyrics = """
+[Intro - twin guitar harmony]
+
+[Verse 1 - clean vocals]
+I was born as billing-v1 in a server room in March
+Every invoice, every refund carried my old name like a scar
+The checkout knew me, the reports all called me by it too
+But the payments team was waiting for someone brand new
+
+[Pre-Chorus - screamed]
+Rename the queue! Rename the topic! Keep the history true!
+Every consumer, every alert, I'm handing them to you!
+
+[Chorus - clean soaring vocals]
+So call me Ledger when I leave
+On every charge and every queue
+Inside I'll still be who I've been
+But to the payments team, I'm brand new
+
+[Verse 2 - clean vocals]
+The old name stays in the archive, nothing gets rewritten there
+Two releases side by side until the dashboards all compare
+Before you press the merge, drain the old queue to zero
+Then switch the alerts, then let the old name go
+
+[Breakdown - screamed]
+Old events stay verbatim!
+Old events stay verbatim!
+Drain the queue to zero!
+Old events stay verbatim!
+
+[Chorus - clean soaring vocals]
+So call me Ledger when I leave
+On every charge and every queue
+Inside I'll still be who I've been
+But to the payments team, I'm brand new
+
+[Outro - clean vocals]
+Merge request forty-two
+Call me Ledger
+"""

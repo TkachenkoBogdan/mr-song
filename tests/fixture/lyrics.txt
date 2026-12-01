@@ -1,0 +1,7 @@
+[Verse 1]
+I ran the pipeline once tonight
+Every check came back in green
+
+[Chorus]
+Green before merge, green before you go
+Every test I wrote is telling me so
