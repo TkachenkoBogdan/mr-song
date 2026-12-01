@@ -42,7 +42,16 @@ for l in $(sed -n "s/^const LOOKS = \[\(.*\)/\1/p;/^  'marquee'/p" "$S/look.mjs"
   [ -s "look-$l.gif" ] || fail "look $l is empty"
 done; pass "all looks render ($(ls look-*.gif | wc -l | tr -d ' '))"
 
-# 6 · attach
+# 6 · an old block is found even after GitLab's editor rewrote its markers
+python3 - "$S/attach.py" <<'PY' || fail "old-block matching"
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location("attach", sys.argv[1]); a = importlib.util.module_from_spec(spec); spec.loader.exec_module(a)
+d = "author text\n\n<!--mr-song:start-->\nold\n<!--mr-song:end-->\n\n<!-- mr-song:start -->\nolder\n<!-- mr-song:end -->\n"
+assert a.OLD_BLOCK.sub("", d).rstrip() == "author text"
+PY
+pass "old blocks found with any marker spacing"
+
+# 7 · attach
 if [ -z "$MR" ]; then
   python3 "$S/attach.py" https://gitlab.com/group/project/-/merge_requests/1 test.mp3 song.toml "Green Before Merge" "e2e" \
     --gif banner.gif --folded-gif look-setlist.gif --dry-run > dry.md && grep -q "<summary>Setlist</summary>" dry.md && grep -q '^\*Chorus\*' dry.md && grep -q 'mr-song:end' dry.md || fail "attach --dry-run lyrics"

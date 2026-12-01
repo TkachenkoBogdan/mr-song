@@ -17,6 +17,8 @@ import urllib.parse
 import urllib.request
 
 START, END = "<!-- mr-song:start -->", "<!-- mr-song:end -->"
+# GitLab's rich-text editor rewrites comments (e.g. without the spaces), so find old blocks by pattern, not by text.
+OLD_BLOCK = re.compile(r"\s*<!--\s*mr-song:start\s*-->.*?<!--\s*mr-song:end\s*-->", re.S)
 
 
 def parse_url(url: str) -> tuple[str, str, str]:
@@ -122,8 +124,7 @@ def main() -> None:
     # Only the song block is ours: drop a previous one (between the markers) and append the new one at the
     # very bottom. Every other byte of the description stays as it was.
     rest = before
-    if START in rest and END in rest:
-        rest = rest[:rest.index(START)].rstrip() + rest[rest.index(END) + len(END):]
+    rest = OLD_BLOCK.sub("", rest)
     after = rest.rstrip() + "\n\n" + block + "\n"
 
     # Last check before the write: someone may have edited the MR since it was read.
