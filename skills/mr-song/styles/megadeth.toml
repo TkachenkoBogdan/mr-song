@@ -1,8 +1,0 @@
-# Sounds like Megadeth, Countdown to Extinction. Named style: used when asked for by name, or set as your default.
-label = "Megadeth, Countdown to Extinction"
-tag = "heavy metal"
-caption = ["Megadeth style, early 90s heavy metal, Countdown to Extinction era, sneering snarling nasal male vocals, mid-tempo marching chugging palm-muted E riff, precise tight rhythm guitars, technical melodic guitar solo, punchy pounding drums, heavy bass, dark menacing political mood, polished 1992 production"]
-bpm = 136
-keys = ["E minor"]
-structures = [["[Intro - marching riff]", "[Verse 1]", "[Chorus]", "[Verse 2]", "[Chorus]", "[Guitar Solo]", "[Chorus]", "[Outro]"]]
-lyrics = "Short shouted lines, menacing and political; the MR as a conspiracy."

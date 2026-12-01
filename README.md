@@ -8,6 +8,23 @@
 
 It only ever appends its own block between `<!-- mr-song -->` markers; a re-run replaces that block and nothing else.
 
+![What an MR gets: the Now playing banner, the theme song player, folded lyrics and the merch table](docs/images/mr-block.png)
+
+*A made-up MR !42 with its song block. The banner and the merch-table GIF are animated:*
+
+![Now playing banner](docs/images/now-playing.gif)
+
+| Setlist | Venue marquee | Tour van route |
+|---|---|---|
+| ![Setlist look](docs/images/look-setlist.gif) | ![Marquee look](docs/images/look-marquee.gif) | ![Van route look](docs/images/look-vanmap.gif) |
+
+<details>
+<summary>All 15 merch-table looks</summary>
+
+![All 15 looks](docs/images/looks.png)
+
+</details>
+
 ## Requirements
 
 | | Minimum | Why |
@@ -72,7 +89,13 @@ Everything runs locally: no music service, no API cost for the audio. A song tak
 
 ## Your own genre
 
-The house sound is 2007 post-hardcore / emo-core. Add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "megadeth version of !42".
+The house sound is 2007 post-hardcore / emo-core. The easiest way to get another sound: ask Claude, in your own words.
+
+```text
+make an mr-song style for early 2000s pop-punk and make it my default
+```
+
+The plugin's `mr-song-style` skill writes the style file, checks it, offers a 30-second preview and sets it as your default. To do it by hand: add a genre as a TOML file in `~/.config/mr-song/styles/`, and make it your default with `style = "<name>"` in `~/.config/mr-song/config.toml`. See [STYLES.md](skills/mr-song/STYLES.md) for the format. Ask for any style by name for one song: "sea-shanty version of !42".
 
 ## Settings
 

@@ -1,8 +1,0 @@
-# Sounds like Saosin / Underoath. Named style: used when asked for by name, or set as your default.
-label = "Saosin / Underoath"
-tag = "emo-core"
-caption = ["Saosin and Underoath style, 2000s post-hardcore emo-core screamo, soaring high-pitched clean tenor male vocals, alternating with raw screamed vocals, intricate tapped melodic guitar leads, heavy breakdowns, fast technical drums, atmospheric synth pads, emotional dramatic build"]
-bpm = 165
-keys = ["D minor"]
-structures = [["[Intro]", "[Verse 1 - clean vocals]", "[Pre-Chorus - screamed]", "[Chorus - clean soaring vocals]", "[Verse 2 - clean vocals]", "[Breakdown - screamed]", "[Chorus - clean soaring vocals]", "[Outro]"]]
-lyrics = "Sincere, dramatic, first person; a screamed repeated technical line; chorus word for word."

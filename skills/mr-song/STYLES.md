@@ -45,7 +45,7 @@ lyrics = "The MR as a voyage. The lead sings a line, the crew answers. Chorus wo
 Tips for captions that work with ACE-Step:
 
 - Genre tags first, then the voice, the instruments, the mood, the production era.
-- Naming a band ("Metallica style, Master of Puppets era") pulls the sound toward it.
+- Naming a scene and an era ("2007 post-hardcore", "90s West Coast") pulls the sound toward it.
 - Leave out words from other genres: one "dance" or "rap" pulls a rock song off course.
 - Change one list item at a time and re-run with `--reroll N` to hear the difference.
 
@@ -54,15 +54,6 @@ Tips for captions that work with ACE-Step:
 | Name | Sounds like | Draws per MR |
 |---|---|---|
 | **post-hardcore-2007** (default) | Saosin, Underoath, Funeral for a Friend | voice, guitars, drums, texture, mood, tempo, key, structure |
-| roses | Funeral for a Friend, *Hours* | fixed |
-| emocore | Saosin / Underoath | fixed |
-| underoath | Underoath, *They're Only Chasing Safety* | fixed |
-| megadeth | Megadeth, *Countdown to Extinction* | fixed |
-| metallica | Metallica, *Master of Puppets* | fixed |
-| rickross | Rick Ross, *Stay Schemin'* | fixed |
-| gfunk | 90s West Coast, 2Pac era | fixed |
-| dualipa | Dua Lipa, *Future Nostalgia* | fixed |
-| bloodhound | Bloodhound Gang | fixed |
 | sea-shanty | a crew choir at sea | instruments, mood, tempo, key |
 
 The house style's reference take is `reference/call-me-ledger/`: read its README for what made it work.

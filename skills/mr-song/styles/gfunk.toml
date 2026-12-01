@@ -1,8 +1,0 @@
-# Sounds like 90s West Coast, 2Pac era. Named style: used when asked for by name, or set as your default.
-label = "90s West Coast, 2Pac era"
-tag = "G-funk"
-caption = ["90s West Coast gangsta rap, G-funk, passionate raspy male rapper, aggressive emotional delivery, rolling funky bassline, whiny high synth lead, laid back heavy drums, soulful sung hook, dark cinematic strings"]
-bpm = 92
-keys = ["C minor"]
-structures = [["[Intro]", "[Verse 1]", "[Hook]", "[Verse 2]", "[Hook]", "[Outro]"]]
-lyrics = "Long passionate bars, a soulful sung hook."
