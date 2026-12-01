@@ -1,6 +1,9 @@
 {
   "name": "mr-song",
-  "owner": { "name": "Bogdan Tkachenko" },
+  "description": "mr-song: turn your GitLab MR into a song, made locally with ACE-Step.",
+  "owner": {
+    "name": "Bogdan Tkachenko"
+  },
   "plugins": [
     {
       "name": "mr-song",
