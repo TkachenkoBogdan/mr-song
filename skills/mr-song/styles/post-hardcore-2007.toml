@@ -19,9 +19,19 @@ caption = [
 ]
 
 # Real bands of the genre. Each song's band name is a mash-up of two of them (e.g. "Funeral for a Saosin").
-bands = ["Saosin", "Underoath", "Funeral for a Friend", "Thursday", "Taking Back Sunday", "The Used",
-  "Silverstein", "Chiodos", "Senses Fail", "Story of the Year", "Hawthorne Heights", "Alesana",
-  "From First to Last", "Finch", "Circa Survive", "Thrice", "Emery", "A Day to Remember"]
+bands = [
+  "Saosin", "Underoath", "Funeral for a Friend", "Thursday", "Taking Back Sunday", "The Used", "Silverstein",
+  "Chiodos", "Senses Fail", "Story of the Year", "Hawthorne Heights", "Alesana", "From First to Last", "Finch",
+  "Circa Survive", "Thrice", "Emery", "A Day to Remember", "Atreyu", "Bring Me the Horizon", "Escape the Fate",
+  "Pierce the Veil", "Blessthefall", "Dance Gavin Dance", "The Devil Wears Prada", "Hopesfall", "Glassjaw",
+  "Brand New", "The Starting Line", "Matchbook Romance", "Armor for Sleep", "Saves the Day",
+  "My Chemical Romance", "Fall Out Boy", "Paramore", "Mayday Parade", "The Red Jumpsuit Apparatus",
+  "Boys Like Girls", "Cute Is What We Aim For", "Hit the Lights", "The Audition", "Scary Kids Scaring Kids",
+  "Vanna", "Norma Jean", "Poison the Well", "Haste the Day", "Before Their Eyes", "Dead Poetic",
+  "Further Seems Forever", "Cartel", "Copeland", "Anberlin", "Mae", "Lostprophets", "Enter Shikari",
+  "Kids in Glass Houses", "Fightstar", "Yellowcard", "Jimmy Eat World", "Dashboard Confessional",
+  "Emarosa", "A Skylit Drive", "In Fear and Faith", "Greeley Estates", "Bayside", "Acceptance",
+  "The Academy Is", "Mychildren Mybride", "Showbread", "Thirty Seconds to Mars"]
 
 bpm = { from = 140, to = 176, step = 4 }
 keys = ["B minor", "C# minor", "D minor", "E minor", "F# minor", "G minor", "A minor"]
