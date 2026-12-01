@@ -1,0 +1,33 @@
+# Early 2000s pop-punk / skate punk. Every MR gets a different draw from the same world.
+label = "Early 2000s punk rock"
+tag = "punk rock"
+
+caption = [
+  "early 2000s pop-punk and skate punk, in the vein of Sum 41 and blink-182, polished bright punk rock production",
+  ["nasal snotty male lead trading lines with a second male vocalist",
+   "energetic male lead with shouted gang vocals on the hook",
+   "two male vocalists trading verses and harmonising on the chorus"],
+  ["fast downstroked power chords", "palm-muted verse riffs exploding into open choruses",
+   "crunchy riffs with quick metal-tinged guitar leads"],
+  ["fast punk beat with busy drum fills", "driving skate punk drums with tom rolls",
+   "half-time breakdown into a double-time chorus"],
+  "punchy melodic bass, big sing-along chorus",
+  ["bratty and carefree", "bittersweet nostalgia", "frustrated and restless", "summer skatepark energy"],
+]
+
+bpm = { from = 168, to = 200, step = 4 }
+keys = ["C major", "D major", "E major", "G major", "A major", "B minor"]
+
+structures = [
+  ["[Intro - guitar riff]", "[Verse 1]", "[Pre-Chorus]", "[Chorus - gang vocals]",
+   "[Verse 2]", "[Pre-Chorus]", "[Chorus - gang vocals]", "[Bridge - half-time]", "[Chorus - gang vocals]", "[Outro]"],
+  ["[Intro - drums]", "[Verse 1]", "[Chorus - gang vocals]", "[Verse 2]", "[Chorus - gang vocals]",
+   "[Guitar Solo]", "[Breakdown - shouted]", "[Chorus - gang vocals]", "[Outro - gang vocals]"],
+]
+
+lyrics = """
+First person, cheeky and self-aware: the MR as a story about growing up, moving out or quitting a dead-end job.
+Short punchy lines with everyday imagery (skateparks, curfews, parents' garage). Sing real names plainly.
+A shouted part built on one repeated technical line.
+A four-line chorus, word for word each time, the title in its first line.
+"""

@@ -1,6 +1,6 @@
 {
   "name": "mr-song",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Turn your MR into a song: lyrics about the MR's real changes, a song generated locally with ACE-Step, and a Now playing banner, player, folded lyrics and a funny merch-table GIF appended to the GitLab MR description.",
   "author": {
     "name": "Bogdan Tkachenko"
